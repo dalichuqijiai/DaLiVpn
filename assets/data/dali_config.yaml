@@ -1,59 +1,5 @@
 proxies:
-  - name: "美国-001"
-    type: vless
-    server: cf.meiqiu816.top
-    port: 2083
-    uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-    network: ws
-    udp: true
-    tls: true
-    servername: cf.meiqiu816.top
-    client-fingerprint: chrome
-    ws-opts:
-      path: /cfws
-      headers:
-        Host: cf.meiqiu816.top
-  - name: "土耳其-002"
-    type: vless
-    server: hong-size-half-pdt.trycloudflare.com
-    port: 443
-    uuid: 7ee00cce-e84e-4bce-94a1-ac2733c8eace
-    network: ws
-    udp: true
-    tls: true
-    servername: hong-size-half-pdt.trycloudflare.com
-    client-fingerprint: chrome
-    ws-opts:
-      path: /dIrpV3b29VV6-us
-      headers:
-        Host: hong-size-half-pdt.trycloudflare.com
-  - name: "德国-003"
-    type: vless
-    server: lay-prairie-corporation-lines.trycloudflare.com
-    port: 443
-    uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
-    network: ws
-    udp: true
-    tls: true
-    servername: lay-prairie-corporation-lines.trycloudflare.com
-    client-fingerprint: chrome
-    ws-opts:
-      path: /AXiiovrXQp
-  - name: "美国-CDN-004"
-    type: vless
-    server: 104.21.84.217
-    port: 443
-    uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-    network: ws
-    udp: true
-    tls: true
-    servername: ws.holograms.media
-    client-fingerprint: chrome
-    ws-opts:
-      path: /ws
-      headers:
-        Host: ws.holograms.media
-  - name: "哥伦比亚-005"
+  - name: "哥伦比亚-001"
     type: vless
     server: unpkg.com
     port: 443
@@ -67,174 +13,9 @@ proxies:
       path: /ws
       headers:
         Host: ws.holograms.media
-  - name: "新加坡-006"
+  - name: "德国-002"
     type: vless
-    server: 104.19.0.1
-    port: 443
-    uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
-    network: ws
-    udp: true
-    tls: true
-    servername: orc.a56.me
-    ws-opts:
-      path: /cdnws
-      headers:
-        Host: orc.a56.me
-  - name: "俄罗斯-007"
-    type: vless
-    server: 104.26.14.111
-    port: 2053
-    uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-    network: ws
-    udp: true
-    tls: true
-    servername: smallyak.com
-    client-fingerprint: chrome
-    ws-opts:
-      path: /api/v2/events
-      headers:
-        Host: smallyak.com
-  - name: "俄罗斯-008"
-    type: vless
-    server: 172.67.67.89
-    port: 2053
-    uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-    network: ws
-    udp: true
-    tls: true
-    servername: smallyak.com
-    client-fingerprint: chrome
-    ws-opts:
-      path: /api/v2/events
-      headers:
-        Host: smallyak.com
-  - name: "荷兰-009"
-    type: vless
-    server: 172.67.159.162
-    port: 443
-    uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
-    network: ws
-    udp: true
-    tls: true
-    servername: abibas.nl.eu.org
-    client-fingerprint: chrome
-    ws-opts:
-      path: /l33tLhx0SFASG4l9FERJ1g
-      headers:
-        Host: abibas.nl.eu.org
-  - name: "美国-010"
-    type: vless
-    server: cdnjs.com
-    port: 2095
-    uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-    network: ws
-    udp: true
-    tls: false
-    ws-opts:
-      path: /
-      headers:
-        Host: openapi.datecamp.dpdns.org
-  - name: "日本-011"
-    type: vless
-    server: 104.21.34.106
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    network: ws
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    client-fingerprint: chrome
-    ws-opts:
-      path: tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - name: "日本-012"
-    type: vless
-    server: 188.114.96.3
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    network: ws
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    client-fingerprint: chrome
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - name: "日本-013"
-    type: vless
-    server: 104.21.33.59
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    network: ws
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    client-fingerprint: ios
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - name: "俄罗斯-014"
-    type: vless
-    server: 104.17.145.145
-    port: 2053
-    uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-    network: ws
-    udp: true
-    tls: true
-    servername: smallyak.com
-    client-fingerprint: chrome
-    ws-opts:
-      path: /api/v2/events
-      headers:
-        Host: smallyak.com
-  - name: "德国-015"
-    type: vless
-    server: 188.114.97.6
-    port: 2083
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    network: ws
-    udp: true
-    tls: true
-    servername: site.check-looks.space
-    client-fingerprint: chrome
-    ws-opts:
-      path: /
-      headers:
-        Host: site.check-looks.space
-  - name: "日本-016"
-    type: vless
-    server: 188.114.97.3
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    network: ws
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    client-fingerprint: chrome
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - name: "日本-017"
-    type: vless
-    server: 104.21.0.1
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    network: ws
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    client-fingerprint: chrome
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - name: "德国-018"
-    type: vless
-    server: 104.16.231.132
+    server: lay-prairie-corporation-lines.trycloudflare.com
     port: 443
     uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
     network: ws
@@ -244,120 +25,35 @@ proxies:
     client-fingerprint: chrome
     ws-opts:
       path: /AXiiovrXQp
-      headers:
-        Host: lay-prairie-corporation-lines.trycloudflare.com
-  - name: "日本-019"
+  - name: "美国-003"
     type: vless
-    server: 172.67.217.240
+    server: saas.sin.fan
     port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
     network: ws
     udp: true
     tls: true
-    servername: jp3.yohototo.top
+    servername: v1n6.11676767.xyz
     client-fingerprint: chrome
     ws-opts:
-      path: tyxyws
+      path: /documents/document/ad
       headers:
-        Host: jp3.yohototo.top
-  - name: "美国-CDN-020"
+        Host: v1n6.11676767.xyz
+  - name: "土耳其-004"
     type: vless
-    server: 188.114.98.0
+    server: hong-size-half-pdt.trycloudflare.com
     port: 443
-    uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+    uuid: 7ee00cce-e84e-4bce-94a1-ac2733c8eace
     network: ws
     udp: true
     tls: true
-    servername: ws.holograms.media
+    servername: hong-size-half-pdt.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
-      path: /ws
+      path: /dIrpV3b29VV6-us
       headers:
-        Host: ws.holograms.media
-  - name: "日本-021"
-    type: vless
-    server: 104.21.6.186
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    network: ws
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    client-fingerprint: edge
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - name: "日本-022"
-    type: vless
-    server: 188.114.97.6
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    network: ws
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    client-fingerprint: android
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - name: "日本-023"
-    type: vless
-    server: 104.21.219.160
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    network: ws
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - name: "日本-024"
-    type: vless
-    server: 188.114.99.137
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    network: ws
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    client-fingerprint: chrome
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - name: "日本-025"
-    type: vless
-    server: 104.21.70.21
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    network: ws
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    client-fingerprint: safari
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - name: "日本-026"
-    type: vless
-    server: 172.67.156.147
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    network: ws
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    client-fingerprint: chrome
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - name: "其他-027"
+        Host: hong-size-half-pdt.trycloudflare.com
+  - name: "其他-005"
     type: vless
     server: ws.holograms.media
     port: 443
@@ -371,7 +67,145 @@ proxies:
       path: /ws
       headers:
         Host: ws.holograms.media
-  - name: "德国-028"
+  - name: "美国-006"
+    type: vless
+    server: cf.meiqiu816.top
+    port: 2083
+    uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+    network: ws
+    udp: true
+    tls: true
+    servername: cf.meiqiu816.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: /cfws
+      headers:
+        Host: cf.meiqiu816.top
+  - name: "日本-007"
+    type: vless
+    server: 188.114.97.6
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    network: ws
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    client-fingerprint: android
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "俄罗斯-008"
+    type: vless
+    server: 104.17.145.145
+    port: 2053
+    uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+    network: ws
+    udp: true
+    tls: true
+    servername: smallyak.com
+    client-fingerprint: chrome
+    ws-opts:
+      path: /api/v2/events
+      headers:
+        Host: smallyak.com
+  - name: "日本-009"
+    type: vless
+    server: 104.21.0.1
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    network: ws
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "美国-CDN-010"
+    type: vless
+    server: 104.21.84.217
+    port: 443
+    uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+    network: ws
+    udp: true
+    tls: true
+    servername: ws.holograms.media
+    client-fingerprint: chrome
+    ws-opts:
+      path: /ws
+      headers:
+        Host: ws.holograms.media
+  - name: "日本-011"
+    type: vless
+    server: 172.67.156.147
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    network: ws
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "美国-012"
+    type: vless
+    server: cdnjs.com
+    port: 2095
+    uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+    network: ws
+    udp: true
+    tls: false
+    ws-opts:
+      path: /
+      headers:
+        Host: openapi.datecamp.dpdns.org
+  - name: "俄罗斯-013"
+    type: vless
+    server: 104.26.14.111
+    port: 2053
+    uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+    network: ws
+    udp: true
+    tls: true
+    servername: smallyak.com
+    client-fingerprint: chrome
+    ws-opts:
+      path: /api/v2/events
+      headers:
+        Host: smallyak.com
+  - name: "日本-014"
+    type: vless
+    server: 188.114.99.137
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    network: ws
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "俄罗斯-015"
+    type: vless
+    server: 172.67.67.89
+    port: 2053
+    uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+    network: ws
+    udp: true
+    tls: true
+    servername: smallyak.com
+    client-fingerprint: chrome
+    ws-opts:
+      path: /api/v2/events
+      headers:
+        Host: smallyak.com
+  - name: "德国-016"
     type: vless
     server: 188.114.99.137
     port: 2083
@@ -384,20 +218,63 @@ proxies:
       path: /
       headers:
         Host: site.check-looks.space
-  - name: "日本-029"
+  - name: "德国-017"
     type: vless
-    server: 104.21.70.228
+    server: 104.16.231.132
+    port: 443
+    uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+    network: ws
+    udp: true
+    tls: true
+    servername: lay-prairie-corporation-lines.trycloudflare.com
+    client-fingerprint: chrome
+    ws-opts:
+      path: /AXiiovrXQp
+      headers:
+        Host: lay-prairie-corporation-lines.trycloudflare.com
+  - name: "德国-018"
+    type: vless
+    server: 188.114.97.6
+    port: 2083
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    network: ws
+    udp: true
+    tls: true
+    servername: site.check-looks.space
+    client-fingerprint: chrome
+    ws-opts:
+      path: /
+      headers:
+        Host: site.check-looks.space
+  - name: "日本-019"
+    type: vless
+    server: 104.21.34.106
     port: 443
     uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
     network: ws
     udp: true
     tls: true
     servername: jp3.yohototo.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "日本-020"
+    type: vless
+    server: 188.114.97.3
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    network: ws
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    client-fingerprint: chrome
     ws-opts:
       path: /tyxyws
       headers:
         Host: jp3.yohototo.top
-  - name: "日本-030"
+  - name: "日本-021"
     type: vless
     server: 104.21.0.87
     port: 443
@@ -411,16 +288,143 @@ proxies:
       path: /tyxyws
       headers:
         Host: jp3.yohototo.top
-  - name: "德国-031"
+  - name: "美国-CDN-022"
     type: vless
-    server: 189.74.114.126
+    server: 188.114.98.0
     port: 443
-    uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
-    network: grpc
+    uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+    network: ws
     udp: true
     tls: true
-    servername: portal.noordeno.space
-    client-fingerprint: firefox
+    servername: ws.holograms.media
+    client-fingerprint: chrome
+    ws-opts:
+      path: /ws
+      headers:
+        Host: ws.holograms.media
+  - name: "日本-023"
+    type: vless
+    server: 104.21.6.186
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    network: ws
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    client-fingerprint: edge
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "日本-024"
+    type: vless
+    server: 104.21.70.228
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    network: ws
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "新加坡-025"
+    type: vless
+    server: 104.19.0.1
+    port: 443
+    uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
+    network: ws
+    udp: true
+    tls: true
+    servername: orc.a56.me
+    ws-opts:
+      path: /cdnws
+      headers:
+        Host: orc.a56.me
+  - name: "日本-026"
+    type: vless
+    server: 104.21.70.21
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    network: ws
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    client-fingerprint: safari
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "日本-027"
+    type: vless
+    server: 172.67.217.240
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    network: ws
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "日本-028"
+    type: vless
+    server: 188.114.96.3
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    network: ws
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    client-fingerprint: chrome
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "日本-029"
+    type: vless
+    server: 104.21.33.59
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    network: ws
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    client-fingerprint: ios
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "日本-030"
+    type: vless
+    server: 104.21.219.160
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    network: ws
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "荷兰-031"
+    type: vless
+    server: 172.67.159.162
+    port: 443
+    uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+    network: ws
+    udp: true
+    tls: true
+    servername: abibas.nl.eu.org
+    client-fingerprint: chrome
+    ws-opts:
+      path: /l33tLhx0SFASG4l9FERJ1g
+      headers:
+        Host: abibas.nl.eu.org
   - name: "其他-032"
     type: vless
     server: upload.appstop.link
@@ -435,59 +439,17 @@ proxies:
     reality-opts:
       public-key: "VY7OrW9bT1wY2YEzVoxKl-dgZSjMjA4RLZII6uXzKxE"
       short-id: "e1f9f88c01d9a741"
-  - name: "新加坡-033"
+  - name: "德国-033"
     type: vless
-    server: 55661dt.nl26.hopnode.icu
+    server: renderer-bridge-1-707.mirra.now
     port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    network: tcp
+    uuid: f0797a52-285f-4ef0-98fe-4f24da9cd2d4
+    network: grpc
     udp: true
     tls: true
-    servername: 55661dt.nl26.hopnode.icu
+    servername: renderer-bridge-1-707.mirra.now
     client-fingerprint: chrome
-    reality-opts:
-      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
-      short-id: "e1fe01eaac657173"
   - name: "德国-034"
-    type: vless
-    server: dc56f0g.pl6.hopnode.icu
-    port: 443
-    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-    network: grpc
-    udp: true
-    tls: true
-    servername: dc56f0g.pl6.hopnode.icu
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: "TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E"
-      short-id: "943707aa6d8f9300"
-  - name: "新加坡-035"
-    type: vless
-    server: 55661dt.nl9.hopnode.icu
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    network: tcp
-    udp: true
-    tls: true
-    servername: 55661dt.nl9.hopnode.icu
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
-      short-id: "e1fe01eaac657173"
-  - name: "新加坡-036"
-    type: vless
-    server: a5f590g.nl26.hopnode.icu
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    network: grpc
-    udp: true
-    tls: true
-    servername: a5f590g.nl26.hopnode.icu
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: "i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ"
-      short-id: "fc8e5fe34703dbb7"
-  - name: "德国-037"
     type: vless
     server: 1907f0t.pl14.hopnode.icu
     port: 443
@@ -500,7 +462,7 @@ proxies:
     reality-opts:
       public-key: "N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc"
       short-id: "a617e095283c19d1"
-  - name: "德国-038"
+  - name: "德国-035"
     type: vless
     server: 5f3c83g.pl14.hopnode.icu
     port: 443
@@ -513,86 +475,7 @@ proxies:
     reality-opts:
       public-key: "ZUG7UYVNvrsxI4szeAUKOiMUoRuzijXnH5nJ_21QmmI"
       short-id: "b1f3c52ec06c575a"
-  - name: "德国-039"
-    type: vless
-    server: rmjadz.tffee.com
-    port: 443
-    uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
-    network: ws
-    udp: true
-    tls: true
-    servername: rmjadz.tffee.com
-    client-fingerprint: android
-    ws-opts:
-      path: /cdn/chunks/9SkueXpRPtSP
-      headers:
-        Host: rmjadz.tffee.com
-  - name: "新加坡-040"
-    type: vless
-    server: 55661dt.nl15.hopnode.icu
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    network: tcp
-    udp: true
-    tls: true
-    servername: 55661dt.nl15.hopnode.icu
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
-      short-id: "e1fe01eaac657173"
-  - name: "新加坡-041"
-    type: vless
-    server: a5f590g.nl15.fenwould.pics
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    network: grpc
-    udp: true
-    tls: true
-    servername: a5f590g.nl15.fenwould.pics
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: "i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ"
-      short-id: "fc8e5fe34703dbb7"
-  - name: "新加坡-042"
-    type: vless
-    server: 55661dt.nl15.fenwould.pics
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    network: tcp
-    udp: true
-    tls: true
-    servername: 55661dt.nl15.fenwould.pics
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
-      short-id: "e1fe01eaac657173"
-  - name: "新加坡-043"
-    type: vless
-    server: a5f590g.nl15.hopnode.icu
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    network: grpc
-    udp: true
-    tls: true
-    servername: a5f590g.nl15.hopnode.icu
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: "i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ"
-      short-id: "fc8e5fe34703dbb7"
-  - name: "新加坡-044"
-    type: vless
-    server: 87.228.92.111
-    port: 50475
-    uuid: 9c4a26fc-cacb-4beb-a13a-9d4df0916277
-    network: grpc
-    udp: true
-    tls: true
-    servername: 29d511g.nl22.marrowby.pics
-    client-fingerprint: android
-    reality-opts:
-      public-key: "A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM"
-      short-id: "bd4132f278ebe5e1"
-  - name: "德国-045"
+  - name: "德国-036"
     type: vless
     server: 79.182.72.75
     port: 443
@@ -605,7 +488,7 @@ proxies:
     reality-opts:
       public-key: "ZUG7UYVNvrsxI4szeAUKOiMUoRuzijXnH5nJ_21QmmI"
       short-id: "b1f3c52ec06c575a"
-  - name: "其他-046"
+  - name: "其他-037"
     type: vless
     server: 4d4f0et.ee5.tidalnest.shop
     port: 443
@@ -618,7 +501,139 @@ proxies:
     reality-opts:
       public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI"
       short-id: "e8295d03424ff37a"
-  - name: "美国-047"
+  - name: "美国-038"
+    type: vless
+    server: 170.62.194.102
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    network: tcp
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: anytype.io
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A"
+      short-id: "eb3f70d5c2adb308"
+  - name: "美国-039"
+    type: vless
+    server: 170.62.194.101
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    network: tcp
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: anytype.io
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A"
+      short-id: "eb3f70d5c2adb308"
+  - name: "新加坡-040"
+    type: vless
+    server: 55661dt.nl26.hopnode.icu
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    network: tcp
+    udp: true
+    tls: true
+    servername: 55661dt.nl26.hopnode.icu
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
+      short-id: "e1fe01eaac657173"
+  - name: "新加坡-041"
+    type: vless
+    server: 55661dt.nl9.hopnode.icu
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    network: tcp
+    udp: true
+    tls: true
+    servername: 55661dt.nl9.hopnode.icu
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
+      short-id: "e1fe01eaac657173"
+  - name: "新加坡-042"
+    type: vless
+    server: 55661dt.nl15.hopnode.icu
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    network: tcp
+    udp: true
+    tls: true
+    servername: 55661dt.nl15.hopnode.icu
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
+      short-id: "e1fe01eaac657173"
+  - name: "新加坡-043"
+    type: vless
+    server: 55661dt.nl15.fenwould.pics
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    network: tcp
+    udp: true
+    tls: true
+    servername: 55661dt.nl15.fenwould.pics
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
+      short-id: "e1fe01eaac657173"
+  - name: "新加坡-044"
+    type: vless
+    server: a5f590g.nl15.fenwould.pics
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    network: grpc
+    udp: true
+    tls: true
+    servername: a5f590g.nl15.fenwould.pics
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ"
+      short-id: "fc8e5fe34703dbb7"
+  - name: "新加坡-045"
+    type: vless
+    server: a5f590g.nl26.hopnode.icu
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    network: grpc
+    udp: true
+    tls: true
+    servername: a5f590g.nl26.hopnode.icu
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ"
+      short-id: "fc8e5fe34703dbb7"
+  - name: "新加坡-046"
+    type: vless
+    server: a5f590g.nl15.hopnode.icu
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    network: grpc
+    udp: true
+    tls: true
+    servername: a5f590g.nl15.hopnode.icu
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ"
+      short-id: "fc8e5fe34703dbb7"
+  - name: "德国-047"
+    type: vless
+    server: dc56f0g.pl6.hopnode.icu
+    port: 443
+    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+    network: grpc
+    udp: true
+    tls: true
+    servername: dc56f0g.pl6.hopnode.icu
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: "TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E"
+      short-id: "943707aa6d8f9300"
+  - name: "美国-048"
     type: vless
     server: 64fcdag.nl28.kettlemoor.icu
     port: 443
@@ -631,21 +646,19 @@ proxies:
     reality-opts:
       public-key: "Dkot74uZTbKvQ0_NcPHgdb8pq9j_RxigEMZUxeelDFY"
       short-id: "b562c58e1a4c8839"
-  - name: "美国-048"
+  - name: "美国-049"
     type: vless
-    server: 176.108.244.50
+    server: 4cbbbbt.nl28.hopnode.icu
     port: 443
-    uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
+    uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
     network: tcp
-    flow: xtls-rprx-vision
     udp: true
     tls: true
-    servername: usa1.nfnpx.online
-    client-fingerprint: firefox
+    client-fingerprint: chrome
     reality-opts:
-      public-key: "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4"
-      short-id: "c47eebaddf019503"
-  - name: "美国-049"
+      public-key: "udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ"
+      short-id: "fa70d1e471ada5da"
+  - name: "美国-050"
     type: vless
     server: 64fcdag.nl28.hopnode.icu
     port: 443
@@ -658,32 +671,7 @@ proxies:
     reality-opts:
       public-key: "Dkot74uZTbKvQ0_NcPHgdb8pq9j_RxigEMZUxeelDFY"
       short-id: "b562c58e1a4c8839"
-  - name: "美国-050"
-    type: vless
-    server: 82.24.154.216
-    port: 443
-    uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
-    network: tcp
-    udp: true
-    tls: true
-    servername: 4cbbbbt.nl28.hopnode.icu
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: "udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ"
-      short-id: "fa70d1e471ada5da"
   - name: "美国-051"
-    type: vless
-    server: 4cbbbbt.nl28.hopnode.icu
-    port: 443
-    uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
-    network: tcp
-    udp: true
-    tls: true
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: "udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ"
-      short-id: "fa70d1e471ada5da"
-  - name: "美国-052"
     type: vless
     server: 4cbbbbt.nl28.kettlemoor.icu
     port: 443
@@ -704,114 +692,112 @@ proxy-groups:
     interval: 120
     tolerance: 50
     proxies:
-      - "美国-001"
-      - "土耳其-002"
-      - "德国-003"
-      - "美国-CDN-004"
-      - "哥伦比亚-005"
-      - "新加坡-006"
-      - "俄罗斯-007"
+      - "哥伦比亚-001"
+      - "德国-002"
+      - "美国-003"
+      - "土耳其-004"
+      - "其他-005"
+      - "美国-006"
+      - "日本-007"
       - "俄罗斯-008"
-      - "荷兰-009"
-      - "美国-010"
+      - "日本-009"
+      - "美国-CDN-010"
       - "日本-011"
-      - "日本-012"
-      - "日本-013"
-      - "俄罗斯-014"
-      - "德国-015"
-      - "日本-016"
-      - "日本-017"
+      - "美国-012"
+      - "俄罗斯-013"
+      - "日本-014"
+      - "俄罗斯-015"
+      - "德国-016"
+      - "德国-017"
       - "德国-018"
       - "日本-019"
-      - "美国-CDN-020"
+      - "日本-020"
       - "日本-021"
-      - "日本-022"
+      - "美国-CDN-022"
       - "日本-023"
       - "日本-024"
-      - "日本-025"
+      - "新加坡-025"
       - "日本-026"
-      - "其他-027"
-      - "德国-028"
+      - "日本-027"
+      - "日本-028"
       - "日本-029"
       - "日本-030"
-      - "德国-031"
+      - "荷兰-031"
       - "其他-032"
-      - "新加坡-033"
+      - "德国-033"
       - "德国-034"
-      - "新加坡-035"
-      - "新加坡-036"
-      - "德国-037"
-      - "德国-038"
-      - "德国-039"
+      - "德国-035"
+      - "德国-036"
+      - "其他-037"
+      - "美国-038"
+      - "美国-039"
       - "新加坡-040"
       - "新加坡-041"
       - "新加坡-042"
       - "新加坡-043"
       - "新加坡-044"
-      - "德国-045"
-      - "其他-046"
-      - "美国-047"
+      - "新加坡-045"
+      - "新加坡-046"
+      - "德国-047"
       - "美国-048"
       - "美国-049"
       - "美国-050"
       - "美国-051"
-      - "美国-052"
   - name: Proxy
     type: select
     proxies:
       - Auto
-      - "美国-001"
-      - "土耳其-002"
-      - "德国-003"
-      - "美国-CDN-004"
-      - "哥伦比亚-005"
-      - "新加坡-006"
-      - "俄罗斯-007"
+      - "哥伦比亚-001"
+      - "德国-002"
+      - "美国-003"
+      - "土耳其-004"
+      - "其他-005"
+      - "美国-006"
+      - "日本-007"
       - "俄罗斯-008"
-      - "荷兰-009"
-      - "美国-010"
+      - "日本-009"
+      - "美国-CDN-010"
       - "日本-011"
-      - "日本-012"
-      - "日本-013"
-      - "俄罗斯-014"
-      - "德国-015"
-      - "日本-016"
-      - "日本-017"
+      - "美国-012"
+      - "俄罗斯-013"
+      - "日本-014"
+      - "俄罗斯-015"
+      - "德国-016"
+      - "德国-017"
       - "德国-018"
       - "日本-019"
-      - "美国-CDN-020"
+      - "日本-020"
       - "日本-021"
-      - "日本-022"
+      - "美国-CDN-022"
       - "日本-023"
       - "日本-024"
-      - "日本-025"
+      - "新加坡-025"
       - "日本-026"
-      - "其他-027"
-      - "德国-028"
+      - "日本-027"
+      - "日本-028"
       - "日本-029"
       - "日本-030"
-      - "德国-031"
+      - "荷兰-031"
       - "其他-032"
-      - "新加坡-033"
+      - "德国-033"
       - "德国-034"
-      - "新加坡-035"
-      - "新加坡-036"
-      - "德国-037"
-      - "德国-038"
-      - "德国-039"
+      - "德国-035"
+      - "德国-036"
+      - "其他-037"
+      - "美国-038"
+      - "美国-039"
       - "新加坡-040"
       - "新加坡-041"
       - "新加坡-042"
       - "新加坡-043"
       - "新加坡-044"
-      - "德国-045"
-      - "其他-046"
-      - "美国-047"
+      - "新加坡-045"
+      - "新加坡-046"
+      - "德国-047"
       - "美国-048"
       - "美国-049"
       - "美国-050"
       - "美国-051"
-      - "美国-052"
 
 rules:
   - MATCH,Proxy
